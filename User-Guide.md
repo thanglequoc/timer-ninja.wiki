@@ -435,7 +435,7 @@ Avoid tracking:
 1. Verify AspectJ plugin is configured correctly
 2. Check that the dependency includes the aspect:
    ```groovy
-   aspect 'io.github.thanglequoc:timer-ninja:1.2.0'
+   aspect 'io.github.thanglequoc:timer-ninja:1.3.0'
    ```
 3. Ensure `enabled = true` (or not set) on the annotation
 
@@ -447,7 +447,7 @@ Avoid tracking:
 
 ### Inconsistent Tracking
 
-1. Ensure you're using the correct version (1.2.0 or later)
+1. Ensure you're using the correct version (1.3.0 or later)
 2. Check for conflicting AOP configurations
 3. Review logs for DEBUG information
    ```xml

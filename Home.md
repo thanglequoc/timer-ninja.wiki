@@ -60,11 +60,11 @@ Timer Ninja automatically:
 
 **Gradle**
 ```groovy
-implementation 'io.github.thanglequoc:timer-ninja:1.2.0'
-aspect 'io.github.thanglequoc:timer-ninja:1.2.0'
+implementation 'io.github.thanglequoc:timer-ninja:1.3.0'
+aspect 'io.github.thanglequoc:timer-ninja:1.3.0'
 
 // Enable this if you want to track methods in Test classes
-testAspect 'io.github.thanglequoc:timer-ninja:1.2.0'
+testAspect 'io.github.thanglequoc:timer-ninja:1.3.0'
 ```
 
 **Maven**
@@ -72,7 +72,7 @@ testAspect 'io.github.thanglequoc:timer-ninja:1.2.0'
 <dependency>
     <groupId>io.github.thanglequoc</groupId>
     <artifactId>timer-ninja</artifactId>
-    <version>1.2.0</version>
+    <version>1.3.0</version>
 </dependency>
 ```
 

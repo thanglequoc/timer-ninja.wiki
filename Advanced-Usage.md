@@ -648,7 +648,7 @@ public void child() {
 3. Verify AspectJ weaving is working correctly
 ```groovy
 // Ensure aspect dependency is included
-aspect 'io.github.thanglequoc:timer-ninja:1.2.0'
+aspect 'io.github.thanglequoc:timer-ninja:1.3.0'
 ```
 
 ### Issue 2: Performance Degradation
